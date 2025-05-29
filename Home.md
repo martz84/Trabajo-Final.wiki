@@ -68,14 +68,19 @@ Paso 20: Generación de gráfico con Bokeh y realizamos el agrupamiento por carr
 ## **4.1 Breve descripción de las visualizaciones generadas**
 
 Fig. 1. Uso de Matplotlib
+
 ![image](https://github.com/user-attachments/assets/2466b98c-1b99-4d04-ad0e-95c1022f4075)
  La figura 1, determina el porcentaje de población según el género que accede al proceso de admisión entre los años 2013 y 2022, identificandose que la población femenina tiene mayor incidencia en ingresar a realizar sus estudios.
+
 Fig. 2. Uso de PyGWalker
+
 ![image](https://github.com/user-attachments/assets/71c7a106-86df-47bd-a4ee-672ef9e9135e)
- La figura 2 la herramienta de visualización permite la creación de gráficos según las variables que desee seleccionar en este caso vemos el número de accesos que han tenido los aspirantes a la plataforma para el registro de admisión, en la que se refleja el menor número de accesos recae en la carrera de Educación Física y Deporte para ambos géneros, así como la que de mayor demanda en el género masculino para la carrera de Ing. Civil y en género femenino la carrera de Enfermería.
+La figura 2 la herramienta de visualización permite la creación de gráficos según las variables que desee seleccionar en este caso vemos el número de accesos que han tenido los aspirantes a la plataforma para el registro de admisión, en la que se refleja el menor número de accesos recae en la carrera de Educación Física y Deporte para ambos géneros, así como la que de mayor demanda en el género masculino para la carrera de Ing. Civil y en género femenino la carrera de Enfermería.
+
 Fig. 3. Uso de Bokeh
+
 ![image](https://github.com/user-attachments/assets/e41ff44d-1b28-4e7d-8363-2b059782e67c)
- La imagen 3 muestra las 10 carreras con mayor demanda identificados en el dataset generado por el agrupamiento de carreras, visualizándose que la de mayores incidencias es la carrera de Administración de Empresas y la de menor es la carrera de Educación Básica en los periodos del 2013 al 2022 en una población de 21149 personas que se inscribieron en el proceso de admisión.
+La imagen 3 muestra las 10 carreras con mayor demanda identificados en el dataset generado por el agrupamiento de carreras, visualizándose que la de mayores incidencias es la carrera de Administración de Empresas y la de menor es la carrera de Educación Básica en los periodos del 2013 al 2022 en una población de 21149 personas que se inscribieron en el proceso de admisión.
 
 ## **5. Conclusiones**
 El desarrollo de este trabajo nos permitió aplicar de manera estructurada conocimientos fundamentales en ciencia de datos, programación en Python y manejo de bases de datos. A través del entorno Jupyter Lab, se logró importar, limpiar y segmentar datos de un archivo CSV, diferenciando conjuntos relevantes de información mediante la separación por columnas específicas. Posteriormente, estos datos fueron almacenados en distintos formatos: uno en una base de datos SQLite y otro en un nuevo archivo CSV, demostrando habilidades en persistencia de datos. Además, se integraron y visualizaron datos provenientes de múltiples fuentes, fomentando la reutilización y escalabilidad del flujo de trabajo. Este tipo de procesamiento conocido por sus siglas en inglés EDA (Exploratory Data Analysis), no solo optimiza tareas repetitivas, sino que también establece una base sólida para análisis posteriores, visualización de datos y toma de decisiones informadas en aprendizaje de máquina. El trabajo realizado refuerza la importancia de dominar herramientas como Pandas, SQLite y JupyterLab en contextos académicos y científicos.
